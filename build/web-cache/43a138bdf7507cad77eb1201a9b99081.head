@@ -1,0 +1,23 @@
+Connection: close
+Content-Length: 12716708
+Server: GitHub.com
+Content-Type: application/wasm
+Last-Modified: Wed, 30 Jul 2025 00:35:46 GMT
+Access-Control-Allow-Origin: *
+Strict-Transport-Security: max-age=31556952
+ETag: "688968e2-c20aa4"
+expires: Sat, 08 Nov 2025 08:11:10 GMT
+Cache-Control: max-age=600
+x-proxy-cache: MISS
+X-GitHub-Request-Id: AD1F:1B41C6:B66B11:B8846F:690EF8C6
+Accept-Ranges: bytes
+Age: 1
+Date: Sat, 08 Nov 2025 08:01:10 GMT
+Via: 1.1 varnish
+X-Served-By: cache-tyo11955-TYO
+X-Cache: MISS
+X-Cache-Hits: 0
+X-Timer: S1762588870.032593,VS0,VE682
+Vary: Accept-Encoding
+X-Fastly-Request-ID: 88ce708e0de17d77102775e80beacd2f0362d2a9
+
